@@ -1,8 +1,6 @@
 # Instagram × Gumroad — Complete Sales Guide
 
-## 📋 Subtitle: Zero Paid Ads. Zero Prior Followers. A Step-by-Step System to Turn Your Website Templates into Consistent Income Using Instagram as Your Storefront.
-
----
+## 📋 Zero Paid Ads. Zero Prior Followers. A Step-by-Step System to Turn Your Website Templates into Consistent Income Using Instagram as Your Storefront.
 
 ## 📖 Project Overview
 
