@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram × Gumroad — Complete Sales Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Satoshi:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0a0f;
+  --bg2:#111118;
+  --bg3:#1a1a24;
+  --bg4:#22222e;
+  --card:#16161f;
+  --border:rgba(255,255,255,0.07);
+  --border2:rgba(255,255,255,0.13);
+  --ink:#f0eee8;
+  --ink2:#a8a49a;
+  --ink3:#5a5750;
+  --pink:#e8306a;
+  --pink2:#ff6b9d;
+  --pink-glow:rgba(232,48,106,0.15);
+  --purple:#8b5cf6;
+  --purple2:#a78bfa;
+  --gold:#f0a500;
+  --gold2:#fbbf24;
+  --green:#10b981;
+  --green2:#34d399;
+  --teal:#06b6d4;
+  --orange:#f97316;
+  --radius:12px;
+  --radius-lg:18px;
+}
+body{font-family:'Satoshi',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:15px;overflow-x:hidden}
+
+/* HERO */
+.hero{
+  min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:5rem 2rem 4rem;position:relative;overflow:hidden;
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:40px 40px;opacity:0.4;
+}
+.hero-glow{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:600px;height:300px;
+  background:radial-gradient(ellipse,rgba(232,48,106,0.25) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(232,48,106,0.12);border:1px solid rgba(232,48,106,0.3);
+  color:var(--pink2);font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  padding:5px 16px;border-radius:20px;margin-bottom:1.5rem;position:relative;
+}
+.hero h1{
+  font-family:'Clash Display',sans-serif;font-size:clamp(2.2rem,6vw,4rem);font-weight:700;
+  line-height:1.1;max-width:700px;position:relative;
+}
+.hero h1 .grad{
+  background:linear-gradient(135deg,var(--pink) 0%,var(--purple2) 50%,var(--pink2) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-sub{font-size:1rem;color:var(--ink2);max-width:500px;margin:1rem auto 2.5rem;position:relative;}
+.hero-pills{display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;position:relative;}
+.pill{
+  background:var(--bg3);border:1px solid var(--border2);border-radius:20px;
+  padding:6px 16px;font-size:12px;font-weight:500;color:var(--ink2);
+}
+.pill span{color:var(--pink2);font-weight:700;}
+
+/* NAV TABS */
+.nav-wrap{background:var(--bg2);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;overflow-x:auto;gap:0;scrollbar-width:none;}
+.nav-inner::-webkit-scrollbar{display:none;}
+.nav-tab{
+  flex-shrink:0;padding:14px 20px;font-size:12px;font-weight:600;color:var(--ink3);
+  text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;
+  border-bottom:2px solid transparent;transition:all 0.2s;white-space:nowrap;
+}
+.nav-tab:hover{color:var(--ink);border-bottom-color:var(--border2);}
+.nav-tab.active{color:var(--pink2);border-bottom-color:var(--pink);}
+
+/* LAYOUT */
+main{max-width:960px;margin:0 auto;padding:3rem 2rem 6rem;}
+.section{margin-bottom:5rem;}
+.sec-head{margin-bottom:2rem;}
+.sec-num{
+  font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--pink);background:var(--pink-glow);border:1px solid rgba(232,48,106,0.2);
+  padding:3px 12px;border-radius:20px;display:inline-block;margin-bottom:0.75rem;
+}
+h2{font-family:'Clash Display',sans-serif;font-size:1.75rem;font-weight:600;line-height:1.2;color:var(--ink);}
+h3{
+  font-family:'Clash Display',sans-serif;font-size:1rem;font-weight:600;
+  color:var(--ink);text-transform:uppercase;letter-spacing:0.08em;
+  margin:2rem 0 0.75rem;
+}
+p{color:var(--ink2);margin-bottom:1rem;font-size:14.5px;}
+strong{color:var(--ink);font-weight:500;}
+code{
+  font-family:monospace;font-size:13px;
+  background:var(--bg3);border:1px solid var(--border);
+  padding:2px 7px;border-radius:5px;color:var(--pink2);
+}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.4rem;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.25rem 0;}
+.card-icon{font-size:1.5rem;margin-bottom:0.6rem;display:block;}
+.card-title{font-family:'Clash Display',sans-serif;font-size:0.9rem;font-weight:600;color:var(--ink);margin-bottom:0.4rem;}
+.card-body{font-size:13px;color:var(--ink2);line-height:1.6;margin:0;}
+
+/* ALERT BOXES */
+.alert{border-radius:var(--radius);padding:1.2rem 1.5rem;margin:1.5rem 0;border-left:3px solid;}
+.alert p{margin:0;font-size:14px;}
+.alert-label{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.4rem;display:block;}
+.alert.pink{background:rgba(232,48,106,0.08);border-color:var(--pink);}
+.alert.pink .alert-label{color:var(--pink2);}
+.alert.purple{background:rgba(139,92,246,0.08);border-color:var(--purple);}
+.alert.purple .alert-label{color:var(--purple2);}
+.alert.gold{background:rgba(240,165,0,0.08);border-color:var(--gold);}
+.alert.gold .alert-label{color:var(--gold2);}
+.alert.green{background:rgba(16,185,129,0.08);border-color:var(--green);}
+.alert.green .alert-label{color:var(--green2);}
+.alert.teal{background:rgba(6,182,212,0.08);border-color:var(--teal);}
+.alert.teal .alert-label{color:var(--teal);}
+
+/* TABLES */
+.tbl-wrap{overflow-x:auto;margin:1.25rem 0;border-radius:var(--radius);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);}
+thead th{
+  background:var(--bg3);color:var(--ink);font-family:'Clash Display',sans-serif;
+  font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;
+  padding:11px 14px;text-align:left;
+}
+tbody td{padding:11px 14px;color:var(--ink2);border-top:1px solid var(--border);vertical-align:top;}
+tbody tr:hover td{background:var(--bg3);}
+
+/* BADGES */
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:10px;}
+.badge.pink{background:rgba(232,48,106,0.15);color:var(--pink2);}
+.badge.green{background:rgba(16,185,129,0.15);color:var(--green2);}
+.badge.gold{background:rgba(240,165,0,0.15);color:var(--gold2);}
+.badge.purple{background:rgba(139,92,246,0.15);color:var(--purple2);}
+.badge.teal{background:rgba(6,182,212,0.15);color:var(--teal);}
+
+/* CHECKLIST */
+.checklist{list-style:none;margin:0.75rem 0;padding:0;}
+.checklist li{
+  padding:6px 0 6px 1.6rem;position:relative;
+  font-size:13.5px;color:var(--ink2);
+  border-bottom:1px solid var(--border);
+}
+.checklist li:last-child{border-bottom:none;}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--green2);font-weight:700;}
+
+/* TIMELINE */
+.timeline{padding-left:2.5rem;position:relative;margin:1.5rem 0;}
+.timeline::before{content:'';position:absolute;left:10px;top:6px;bottom:6px;width:1px;background:var(--border2);}
+.tl-item{position:relative;margin-bottom:2rem;}
+.tl-dot{
+  position:absolute;left:-2.5rem;top:3px;
+  width:20px;height:20px;border-radius:50%;
+  background:var(--pink);color:#fff;
+  font-family:'Clash Display',sans-serif;font-size:10px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+}
+.tl-week{font-size:10px;font-weight:700;color:var(--pink);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:3px;}
+.tl-title{font-family:'Clash Display',sans-serif;font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:0.5rem;}
+.tl-goal{
+  display:inline-block;font-size:11px;font-weight:600;
+  background:rgba(16,185,129,0.12);color:var(--green2);border:1px solid rgba(16,185,129,0.2);
+  padding:2px 10px;border-radius:10px;margin-bottom:0.7rem;
+}
+.tl-tasks{list-style:none;padding:0;margin:0;}
+.tl-tasks li{font-size:13px;color:var(--ink2);padding:3px 0 3px 1.2rem;position:relative;}
+.tl-tasks li::before{content:'→';position:absolute;left:0;color:var(--pink);font-size:11px;top:4px;}
+
+/* BIO CARDS */
+.bio-card{
+  background:var(--bg3);border:1px solid var(--border2);border-radius:var(--radius-lg);
+  padding:1.5rem;margin:0.75rem 0;
+}
+.bio-handle{font-family:'Clash Display',sans-serif;font-size:1.1rem;font-weight:700;color:var(--pink2);margin-bottom:0.2rem;}
+.bio-niche{font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.8rem;}
+.bio-text{font-size:13.5px;color:var(--ink);line-height:1.6;white-space:pre-line;font-family:monospace;}
+.bio-link{font-size:12px;color:var(--teal);margin-top:0.5rem;}
+
+/* CAPTION TEMPLATE */
+.caption-box{
+  background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.3rem 1.5rem;margin:1rem 0;font-family:monospace;font-size:13px;
+  color:var(--ink2);line-height:1.8;white-space:pre-line;
+  border-left:3px solid var(--purple);
+}
+.caption-box .cap-label{
+  font-family:'Satoshi',sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;
+  letter-spacing:0.1em;color:var(--purple2);margin-bottom:0.6rem;display:block;
+}
+
+/* CONTENT PILLARS */
+.pillar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0.8rem;margin:1.25rem 0;}
+.pillar{border-radius:var(--radius);padding:1.1rem;border:1px solid var(--border);}
+.pillar-icon{font-size:1.3rem;margin-bottom:0.4rem;}
+.pillar-name{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.3rem;}
+.pillar-desc{font-size:12.5px;color:var(--ink2);line-height:1.5;}
+
+/* HASHTAG BOX */
+.hashtag-box{
+  background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-wrap:wrap;gap:6px;margin:1rem 0;
+}
+.ht{
+  font-size:12px;background:var(--bg4);border:1px solid var(--border);
+  color:var(--teal);padding:3px 10px;border-radius:10px;
+}
+
+/* METRICS TABLE */
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0.8rem;margin:1.25rem 0;}
+.metric{background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;text-align:center;}
+.metric-num{font-family:'Clash Display',sans-serif;font-size:1.5rem;font-weight:700;color:var(--pink2);display:block;}
+.metric-label{font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:0.08em;margin-top:2px;}
+
+/* CONTENT CALENDAR */
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:1.2rem 0;}
+.cal-day{
+  background:var(--bg3);border:1px solid var(--border);border-radius:8px;
+  padding:0.6rem 0.4rem;text-align:center;font-size:11px;
+}
+.cal-day-name{color:var(--ink3);font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;}
+.cal-post{
+  background:var(--bg4);border-radius:5px;padding:3px 4px;
+  font-size:10.5px;color:var(--ink2);margin-top:3px;line-height:1.3;
+}
+.cal-post.reel{border-left:2px solid var(--pink);}
+.cal-post.carousel{border-left:2px solid var(--purple);}
+.cal-post.story{border-left:2px solid var(--gold);}
+.cal-post.static{border-left:2px solid var(--teal);}
+.cal-day.rest .cal-day-name{color:var(--ink3);}
+
+/* GUMROAD SETUP */
+.step-list{counter-reset:steps;list-style:none;padding:0;margin:1rem 0;}
+.step-list li{
+  counter-increment:steps;padding:0.8rem 0 0.8rem 2.5rem;
+  border-bottom:1px solid var(--border);position:relative;
+  font-size:14px;color:var(--ink2);
+}
+.step-list li:last-child{border-bottom:none;}
+.step-list li::before{
+  content:counter(steps);position:absolute;left:0;top:10px;
+  width:20px;height:20px;border-radius:50%;
+  background:var(--pink);color:#fff;
+  font-family:'Clash Display',sans-serif;font-size:10px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  line-height:1;text-align:center;
+}
+
+/* REEL IDEAS */
+.reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.2rem 0;}
+.reel-card{
+  background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.2rem;border-top:3px solid var(--pink);
+}
+.reel-num{font-size:10px;color:var(--pink);font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.3rem;}
+.reel-title{font-family:'Clash Display',sans-serif;font-size:0.9rem;font-weight:600;color:var(--ink);margin-bottom:0.5rem;}
+.reel-hook{font-size:12px;color:var(--ink2);margin-bottom:0.5rem;}
+.reel-format{font-size:11px;color:var(--ink3);}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.2rem 0;}
+@media(max-width:600px){
+  .two-col{grid-template-columns:1fr;}
+  .cal-grid{grid-template-columns:repeat(4,1fr);}
+  .hero h1{font-size:2rem;}
+  main{padding:2rem 1rem 4rem;}
+}
+
+/* DIVIDER */
+.divider{border:none;border-top:1px solid var(--border);margin:4rem 0;}
+
+/* PROFILE MOCKUP */
+.ig-profile{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);
+  overflow:hidden;max-width:400px;margin:1.5rem auto;
+}
+.ig-profile-top{background:var(--bg3);padding:1.5rem;display:flex;align-items:flex-start;gap:1rem;}
+.ig-avatar{
+  width:64px;height:64px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--purple));
+  flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;color:#fff;
+}
+.ig-stats{display:flex;gap:1rem;margin-top:0.8rem;}
+.ig-stat{text-align:center;}
+.ig-stat-n{font-family:'Clash Display',sans-serif;font-size:1rem;font-weight:700;color:var(--ink);}
+.ig-stat-l{font-size:10px;color:var(--ink3);}
+.ig-name{font-weight:700;color:var(--ink);font-size:0.95rem;}
+.ig-handle{font-size:12px;color:var(--ink3);}
+.ig-bio-text{font-size:12.5px;color:var(--ink2);line-height:1.6;margin-top:0.5rem;white-space:pre-line;}
+.ig-link{font-size:12px;color:var(--teal);margin-top:0.3rem;}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+.ig-cell{aspect-ratio:1;background:var(--bg4);display:flex;align-items:center;justify-content:center;font-size:1.5rem;}
+
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--border);text-align:center;padding:2rem;font-size:12px;color:var(--ink3);}
+
+/* PRINT / accessibility */
+@media print{.nav-wrap{display:none;}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-badge">Complete Organic Playbook — 2025</div>
+  <h1>Sell Website Templates on<br><span class="grad">Instagram × Gumroad</span></h1>
+  <p class="hero-sub">Zero paid ads. Zero prior followers. A step-by-step system to turn your templates into consistent income using Instagram as your storefront.</p>
+  <div class="hero-pills">
+    <div class="pill"><span>₹0</span> Ad Spend</div>
+    <div class="pill"><span>12-Week</span> Action Plan</div>
+    <div class="pill"><span>30+</span> Ready Templates</div>
+    <div class="pill"><span>100%</span> Organic Growth</div>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav-wrap">
+  <div class="nav-inner">
+    <a class="nav-tab" href="#prep">Preparation</a>
+    <a class="nav-tab" href="#gumroad">Gumroad Setup</a>
+    <a class="nav-tab" href="#ig-setup">IG Profile</a>
+    <a class="nav-tab" href="#usernames">Usernames & Bio</a>
+    <a class="nav-tab" href="#content">Content Strategy</a>
+    <a class="nav-tab" href="#reels">Reels & Carousels</a>
+    <a class="nav-tab" href="#engagement">Engagement</a>
+    <a class="nav-tab" href="#hashtags">Hashtags & Timing</a>
+    <a class="nav-tab" href="#funnel">Sales Funnel</a>
+    <a class="nav-tab" href="#plan">12-Week Plan</a>
+    <a class="nav-tab" href="#compliance">Compliance</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ════════════════════════════════════ SECTION 1: PREP ══════════════════════════════════════ -->
+<div class="section" id="prep">
+  <div class="sec-head">
+    <div class="sec-num">Section 01</div>
+    <h2>Preparation: Product, Pricing & Strategy</h2>
+  </div>
+  <p>Before you post a single Instagram story, these fundamentals must be locked in. Skipping this step is why most sellers make zero sales in month one.</p>
+
+  <h3>Define Your Product Clearly</h3>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-icon">🎯</span>
+      <div class="card-title">Pick One Niche First</div>
+      <p class="card-body">Freelancer portfolio, restaurant, salon, clinic, gym, or startup landing page. One niche = one audience = one clear Instagram identity. Don't be generic.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📦</span>
+      <div class="card-title">Package It Properly</div>
+      <p class="card-body">A .zip with: all HTML/CSS/JS, /assets/ folder, README.md, licence.txt, CHANGELOG.txt. Buyers need to feel they got more than expected.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🔗</span>
+      <div class="card-title">Live Preview is Non-Negotiable</div>
+      <p class="card-body">Host a demo on Netlify or GitHub Pages. Without a live preview URL, your Instagram posts can't convert. People buy what they can see working.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">💬</span>
+      <div class="card-title">One-Line Value Prop</div>
+      <p class="card-body">Write it before anything else: "A professional photographer portfolio you can launch in 30 minutes, for ₹999." You'll use this everywhere.</p>
+    </div>
+  </div>
+
+  <h3>Pricing Tiers to Set Up</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Tier</th><th>Price</th><th>What's Included</th><th>Licence</th><th>Priority</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Personal</strong></td><td>₹799 – ₹1,999</td><td>Source files + README + 1-year updates</td><td>1 site, personal only</td><td><span class="badge pink">Primary</span></td></tr>
+        <tr><td><strong>Commercial</strong></td><td>₹2,999 – ₹5,999</td><td>Above + use for one client project</td><td>1 end project</td><td><span class="badge green">Upsell Target</span></td></tr>
+        <tr><td><strong>Extended</strong></td><td>₹8,999 – ₹24,999</td><td>Above + unlimited projects, priority support</td><td>Multi-use</td><td><span class="badge gold">Agency Buyers</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert pink">
+    <span class="alert-label">Strategy Note</span>
+    <p>On Instagram, <strong>lead with the Personal tier price</strong> in all posts and stories. The low price removes the first objection. The Commercial tier sells itself once they're on your Gumroad page and see the value.</p>
+  </div>
+
+  <h3>Value Proposition (Copy-Paste Ready)</h3>
+  <div class="caption-box">
+<span class="cap-label">Your Core Value Prop — Use This Everywhere</span>
+"I make professional website templates for [niche] that you can launch in under an hour — no coding needed, no designer fees, no waiting weeks. One payment, yours forever."
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 2: GUMROAD ══════════════════════════════════ -->
+<div class="section" id="gumroad">
+  <div class="sec-head">
+    <div class="sec-num">Section 02</div>
+    <h2>Gumroad Setup — Complete Configuration</h2>
+  </div>
+
+  <h3>Step-by-Step Gumroad Account Setup</h3>
+  <ol class="step-list">
+    <li>Go to <strong>gumroad.com → Create an account</strong> with your professional email. Use a name that matches your Instagram handle exactly (e.g. <code>websbykarthik</code>).</li>
+    <li>Go to <strong>Settings → Profile</strong>. Add your photo/logo, a short bio (same as your Instagram bio), and website URL (your Instagram profile URL for now).</li>
+    <li>Go to <strong>Settings → Payments</strong>. Connect your bank account (Gumroad supports Indian bank transfers via Payoneer or direct). Set a payout threshold of ₹2,000.</li>
+    <li>Go to <strong>Settings → Taxes</strong>. If your annual revenue will exceed ₹20 lakh, register for GST. Below that, select "Individual / No Tax ID" for now.</li>
+    <li>Click <strong>+ New Product → Digital Product</strong>. Name it clearly (e.g. "Lumina — Freelancer Portfolio Template").</li>
+    <li>Upload your .zip file. Add the <strong>live preview URL</strong> (Netlify link) in the product description. This is critical for Instagram conversions.</li>
+    <li>Set up <strong>3 pricing variants</strong>: Personal, Commercial, Extended. Gumroad's "variants" feature handles this natively.</li>
+    <li>Write your product description (see sample in Section 1). Use line breaks generously — walls of text kill conversions.</li>
+    <li>Upload a <strong>cover image</strong>: 1280×720px showing a mockup of the template on a laptop + phone (use Canva free). This image appears in Instagram links too.</li>
+    <li>Enable <strong>"Allow customers to pay more"</strong> toggle — some buyers will tip you. Easy extra income.</li>
+    <li>Set up your <strong>Gumroad profile page URL</strong>: <code>gumroad.com/yourusername</code> — this is what goes in your Instagram bio.</li>
+    <li>Turn on <strong>email receipts and download confirmations</strong> in Settings → Emails. Customise the receipt email with your Instagram handle and a note asking for a review.</li>
+  </ol>
+
+  <h3>Analytics to Enable</h3>
+  <div class="two-col">
+    <div class="card">
+      <div class="card-title">Gumroad Built-in Analytics</div>
+      <p class="card-body">Dashboard shows: page views, conversions, revenue per product. Check weekly. Your goal: 3–5% conversion rate (100 visits = 3–5 sales). Below 1% = fix your product page copy or price.</p>
+    </div>
+    <div class="card">
+      <div class="card-title">UTM Tracking for Instagram</div>
+      <p class="card-body">Add <code>?utm_source=instagram&utm_medium=bio</code> to your Gumroad link in Instagram bio. This tells you exactly how many clicks convert from Instagram.</p>
+    </div>
+  </div>
+
+  <h3>Post-Sale Automation</h3>
+  <ol class="step-list">
+    <li><strong>Immediate:</strong> Buyer gets auto-email with download link (Gumroad handles this automatically).</li>
+    <li><strong>48 hours later:</strong> Set up Gumroad's "Follow-up email" to trigger 2 days after purchase asking for a review and offering a 20% discount on their next template.</li>
+    <li><strong>Refund policy:</strong> Paste into your product description: "Due to the digital nature of this product, refunds are available within 7 days if you haven't downloaded the files. Technical issues? Message me directly on Instagram @yourusername and I'll fix it."</li>
+  </ol>
+
+  <div class="alert green">
+    <span class="alert-label">Your Most Important Gumroad URL</span>
+    <p>Your Gumroad profile page: <strong>gumroad.com/yourusername</strong> — this lists all your products. Put THIS in your Instagram bio, not individual product links. As you add more templates, buyers can browse them all from one link. Alternatively, use Linktree free tier to link to all products individually.</p>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 3: IG PROFILE ═══════════════════════════════ -->
+<div class="section" id="ig-setup">
+  <div class="sec-head">
+    <div class="sec-num">Section 03</div>
+    <h2>Instagram Profile Optimisation</h2>
+  </div>
+  <p>Your profile is a landing page. A stranger decides in 3 seconds whether to follow you. Every element must answer: <em>"What do you sell, who is it for, and why should I trust you?"</em></p>
+
+  <h3>Profile Mockup — Optimised Structure</h3>
+  <div class="ig-profile">
+    <div class="ig-profile-top">
+      <div>
+        <div class="ig-avatar">W</div>
+        <div class="ig-stats">
+          <div class="ig-stat"><div class="ig-stat-n">48</div><div class="ig-stat-l">Posts</div></div>
+          <div class="ig-stat"><div class="ig-stat-n">1.2K</div><div class="ig-stat-l">Followers</div></div>
+          <div class="ig-stat"><div class="ig-stat-n">320</div><div class="ig-stat-l">Following</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="ig-name">WebsByKarthik</div>
+        <div class="ig-handle">@websbykarthik</div>
+        <div class="ig-bio-text">🌐 Website templates for Indian freelancers
+💻 HTML/CSS · Launch in 30 mins
+⬇️ 500+ downloads · 5★ reviews
+👇 Grab yours — starts at ₹999</div>
+        <div class="ig-link">🔗 gumroad.com/websbykarthik</div>
+      </div>
+    </div>
+    <div class="ig-grid">
+      <div class="ig-cell">🖥️</div>
+      <div class="ig-cell">📱</div>
+      <div class="ig-cell">⚡</div>
+      <div class="ig-cell">🎨</div>
+      <div class="ig-cell">💼</div>
+      <div class="ig-cell">✨</div>
+    </div>
+  </div>
+
+  <h3>Profile Elements Breakdown</h3>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-icon">🖼️</span>
+      <div class="card-title">Profile Photo</div>
+      <p class="card-body">Use your real face — accounts with faces convert 3× better than logos for indie sellers. Clean background, good lighting. OR use a bold text logo (your initials in a coloured circle) if you prefer brand-first.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📛</span>
+      <div class="card-title">Display Name</div>
+      <p class="card-body">Include a keyword: "Karthik · Web Templates" or "WebsByKarthik 🌐". Instagram searches display names. This gets you found in non-hashtag searches.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📝</span>
+      <div class="card-title">Bio (150 chars)</div>
+      <p class="card-body">Line 1: What you sell. Line 2: Who it's for. Line 3: Social proof (downloads/reviews). Line 4: CTA with emoji pointing to link. Every line earns its place.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🔗</span>
+      <div class="card-title">Link in Bio</div>
+      <p class="card-body">Single link → your Gumroad profile page. Or use Linktree free with 3 links: "Browse All Templates" + "Most Popular Template" + "Contact Me". Update with a new product link every launch.</p>
+    </div>
+  </div>
+
+  <h3>Highlights Setup (5 Covers — Label & Content)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Highlight Name</th><th>Icon</th><th>Content Inside</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Templates</strong></td><td>🖥️</td><td>Story slides showing each template demo, with "Swipe up / Link in bio" CTA</td><td>Product showcase</td></tr>
+        <tr><td><strong>Reviews</strong></td><td>⭐</td><td>Screenshots of 5-star Gumroad reviews + DM testimonials</td><td>Social proof</td></tr>
+        <tr><td><strong>How It Works</strong></td><td>⚡</td><td>3-story sequence: Buy → Download → Edit → Launch in 30 min</td><td>Removes friction</td></tr>
+        <tr><td><strong>FAQ</strong></td><td>❓</td><td>"Do I need coding skills?" "Can I use this for a client?" "How do I get updates?"</td><td>Objection handling</td></tr>
+        <tr><td><strong>Free Stuff</strong></td><td>🎁</td><td>Link to a free colour palette, free icon pack, or a free 1-page mini template</td><td>Email capture / trust</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="alert teal">
+    <span class="alert-label">Highlight Cover Design</span>
+    <p>Use Canva free to make all 5 highlight covers with the same colour background (pick your brand colour) and a simple white icon. Consistent covers = professional = trust. Takes 20 minutes once.</p>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 4: USERNAMES ════════════════════════════════ -->
+<div class="section" id="usernames">
+  <div class="sec-head">
+    <div class="sec-num">Section 04</div>
+    <h2>Usernames, Bio Options & Visual Identity</h2>
+  </div>
+
+  <h3>10 Username Options (Check Availability)</h3>
+  <p>A good username is short (under 20 chars), memorable, clearly signals web/design, and ideally has no dots or underscores. Check availability on Instagram before deciding.</p>
+
+  <div class="two-col">
+    <div>
+      <div class="bio-card">
+        <div class="bio-handle">@websbykarthik</div>
+        <div class="bio-niche">Personalised · Trustworthy</div>
+        <p class="card-body" style="font-size:12.5px;">Personal brand. Builds trust fast. Works if you're okay being the face of the brand.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@templatestore.in</div>
+        <div class="bio-niche">Brand · India-Focused</div>
+        <p class="card-body" style="font-size:12.5px;">Sounds like a business. Works if you plan to scale beyond solo. The ".in" signals India-focus to local buyers.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@htmlhut</div>
+        <div class="bio-niche">Catchy · Memorable</div>
+        <p class="card-body" style="font-size:12.5px;">Short, punchy, easy to say aloud. Great for word-of-mouth referrals. "Buy it from @htmlhut" flows naturally.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@sitecrafted</div>
+        <div class="bio-niche">Professional · Clean</div>
+        <p class="card-body" style="font-size:12.5px;">Implies quality craftsmanship. Works for premium positioning (₹3,000+ templates).</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@pixellaunch</div>
+        <div class="bio-niche">Energetic · Modern</div>
+        <p class="card-body" style="font-size:12.5px;">"Launch" signals speed — aligns with "get online fast" value prop. Great for startup-focused templates.</p>
+      </div>
+    </div>
+    <div>
+      <div class="bio-card">
+        <div class="bio-handle">@thewebshoppe</div>
+        <div class="bio-niche">Shop Feel · Approachable</div>
+        <p class="card-body" style="font-size:12.5px;">"Shoppe" = boutique feeling. Approachable for non-technical buyers (salon, restaurant owners).</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@codedpages</div>
+        <div class="bio-niche">Technical · Dev-Friendly</div>
+        <p class="card-body" style="font-size:12.5px;">Attracts developers who want to resell or customise your templates. Good if you're targeting the extended licence market.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@launchreadytemplates</div>
+        <div class="bio-niche">Descriptive · SEO-Friendly</div>
+        <p class="card-body" style="font-size:12.5px;">Longer but crystal-clear. Someone searching "templates" on Instagram is more likely to find and follow you.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@webkitindia</div>
+        <div class="bio-niche">India-Specific · Trustworthy</div>
+        <p class="card-body" style="font-size:12.5px;">Signals you serve Indian buyers specifically. Indian small businesses prefer local-feeling brands they can DM in their language.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-handle">@dropsite_co</div>
+        <div class="bio-niche">Startup Vibes · Premium</div>
+        <p class="card-body" style="font-size:12.5px;">"Drop" implies exclusive releases. Works if you plan to do limited template drops — creates scarcity and hype.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert gold">
+    <span class="alert-label">Recommendation</span>
+    <p>If you're in Tamil Nadu/South India targeting local businesses: <strong>@webkitindia</strong> or <strong>@templatestore.in</strong>. If you're building a personal brand: <strong>@websbykarthik</strong>. If you want a catchy brandable name: <strong>@htmlhut</strong> or <strong>@pixellaunch</strong>.</p>
+  </div>
+
+  <h3>5 Ready-to-Use Bio Options</h3>
+  <p>Each bio is exactly 150 characters or fewer. Copy the one that fits your style:</p>
+
+  <div class="bio-card">
+    <div class="bio-handle">Bio Option 1 — Freelancer Focus</div>
+    <div class="bio-text">
+🖥️ Website templates for Indian freelancers
+💡 Launch your portfolio in 30 mins · No code
+⭐ 500+ happy buyers
+👇 Starts ₹999 → Link below</div>
+  </div>
+
+  <div class="bio-card">
+    <div class="bio-handle">Bio Option 2 — Business Focus</div>
+    <div class="bio-text">
+🌐 Get your business online today
+📦 Ready-made website templates · HTML/CSS
+💼 Restaurants · Clinics · Salons · Shops
+🔗 Browse & buy → gumroad.com/yourusername</div>
+  </div>
+
+  <div class="bio-card">
+    <div class="bio-handle">Bio Option 3 — Urgency + Social Proof</div>
+    <div class="bio-text">
+⚡ Stop losing customers with no website
+🎨 Premium templates · ₹999 onwards
+✅ 5★ rated · Instant download
+👇 Get yours now ↓</div>
+  </div>
+
+  <div class="bio-card">
+    <div class="bio-handle">Bio Option 4 — Personal Brand</div>
+    <div class="bio-text">
+Hi, I'm [Name] 👋 I build website templates
+🛠️ Clean HTML · Fully responsive · Fast load
+📸 Portfolio | 🍽️ Restaurant | 🏋️ Gym & more
+💸 Starting ₹799 → Link in bio</div>
+  </div>
+
+  <div class="bio-card">
+    <div class="bio-handle">Bio Option 5 — Premium / Studio Feel</div>
+    <div class="bio-text">
+Crafting websites that mean business 🖤
+Handcoded templates · Launch-ready
+For freelancers · startups · local brands
+→ Shop below · DM for custom work</div>
+  </div>
+
+  <h3>Visual Identity System</h3>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-icon">🎨</span>
+      <div class="card-title">Pick 3 Brand Colours</div>
+      <p class="card-body">One dark (backgrounds), one bright (CTAs/accents), one neutral (text). Use these on every post, thumbnail, highlight cover, and Gumroad banner. Consistency = recognition.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🔤</span>
+      <div class="card-title">2 Fonts Only</div>
+      <p class="card-body">One bold display font for headlines on graphics (Clash Display, Syne, or Space Grotesk). One clean sans for body text. Download both from Google Fonts to use in Canva.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📐</span>
+      <div class="card-title">Canva Template Set</div>
+      <p class="card-body">Create 5 Canva templates: Post graphic, Carousel slide, Story frame, Reel thumbnail, Highlight cover. Lock the brand elements (colours, fonts, logo). Every post takes 5 mins to make.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🖼️</span>
+      <div class="card-title">Feed Aesthetic</div>
+      <p class="card-body">Alternate between: dark-background mockup posts, bright-background tip posts, and text-heavy carousel slides. 3-post rhythm keeps the feed visually interesting without a complex plan.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 5: CONTENT STRATEGY ════════════════════════ -->
+<div class="section" id="content">
+  <div class="sec-head">
+    <div class="sec-num">Section 05</div>
+    <h2>Content Strategy: Pillars, Posts & Cadence</h2>
+  </div>
+
+  <h3>5 Content Pillars (Never Run Out of Ideas)</h3>
+  <div class="pillar-grid">
+    <div class="pillar" style="background:rgba(232,48,106,0.07);border-color:rgba(232,48,106,0.2);">
+      <div class="pillar-icon">🛍️</div>
+      <div class="pillar-name" style="color:var(--pink2);">Product</div>
+      <p class="pillar-desc">Template demos, feature highlights, before/after mockups. Direct sells. 20% of posts.</p>
+    </div>
+    <div class="pillar" style="background:rgba(139,92,246,0.07);border-color:rgba(139,92,246,0.2);">
+      <div class="pillar-icon">💡</div>
+      <div class="pillar-name" style="color:var(--purple2);">Education</div>
+      <p class="pillar-desc">Web tips, HTML tricks, design principles, "what makes a good website." Builds authority. 35% of posts.</p>
+    </div>
+    <div class="pillar" style="background:rgba(16,185,129,0.07);border-color:rgba(16,185,129,0.2);">
+      <div class="pillar-icon">🌟</div>
+      <div class="pillar-name" style="color:var(--green2);">Social Proof</div>
+      <p class="pillar-desc">Reviews, testimonials, buyer websites in the wild, DM screenshots (with permission). Builds trust. 20% of posts.</p>
+    </div>
+    <div class="pillar" style="background:rgba(240,165,0,0.07);border-color:rgba(240,165,0,0.2);">
+      <div class="pillar-icon">🎬</div>
+      <div class="pillar-name" style="color:var(--gold2);">Behind the Scenes</div>
+      <p class="pillar-desc">Your build process, design decisions, "why I made it this way." Humanises you. 15% of posts.</p>
+    </div>
+    <div class="pillar" style="background:rgba(6,182,212,0.07);border-color:rgba(6,182,212,0.2);">
+      <div class="pillar-icon">🤝</div>
+      <div class="pillar-name" style="color:var(--teal);">Community</div>
+      <p class="pillar-desc">Reply, share others' work, industry polls, "which template do you prefer?" drives engagement. 10% of posts.</p>
+    </div>
+  </div>
+
+  <h3>Weekly Content Calendar (4–5 Posts Per Week)</h3>
+  <div class="cal-grid">
+    <div class="cal-day">
+      <div class="cal-day-name">Mon</div>
+      <div class="cal-post carousel">📊 Carousel<br>"5 signs your biz needs a website NOW"</div>
+    </div>
+    <div class="cal-day">
+      <div class="cal-day-name">Tue</div>
+      <div class="cal-post story">📱 Stories<br>Poll: "Do you have a website?" + link to template</div>
+    </div>
+    <div class="cal-day">
+      <div class="cal-day-name">Wed</div>
+      <div class="cal-post reel">🎬 Reel<br>Template demo speedrun (15–30 sec)</div>
+    </div>
+    <div class="cal-day">
+      <div class="cal-day-name">Thu</div>
+      <div class="cal-post static">🖼️ Static<br>Buyer review screenshot + "this could be you"</div>
+    </div>
+    <div class="cal-day">
+      <div class="cal-day-name">Fri</div>
+      <div class="cal-post carousel">📊 Carousel<br>"How to launch your website this weekend"</div>
+    </div>
+    <div class="cal-day">
+      <div class="cal-day-name">Sat</div>
+      <div class="cal-post reel">🎬 Reel<br>Behind-the-scenes: building a template</div>
+    </div>
+    <div class="cal-day rest">
+      <div class="cal-day-name">Sun</div>
+      <div class="cal-post story">📱 Stories only<br>Engagement + reply to DMs</div>
+    </div>
+  </div>
+  <p style="font-size:12px;color:var(--ink3);margin-top:0.5rem;">🔴 Reel &nbsp;|&nbsp; 🟣 Carousel &nbsp;|&nbsp; 🟡 Story &nbsp;|&nbsp; 🔵 Static post</p>
+
+  <h3>6 Post Ideas for the First 2 Weeks</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>#</th><th>Post Type</th><th>Topic</th><th>CTA</th><th>Pillar</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Reel (30s)</td><td>"Watch me build a portfolio website in 2 hours"</td><td>Link in bio to buy the template</td><td><span class="badge pink">BTS</span></td></tr>
+        <tr><td>2</td><td>Carousel (7 slides)</td><td>"5 things every freelancer portfolio MUST have"</td><td>"Download my template that has all 5"</td><td><span class="badge purple">Education</span></td></tr>
+        <tr><td>3</td><td>Static image</td><td>Full mockup of your template on laptop + mobile</td><td>"₹999. Grab it. Link in bio."</td><td><span class="badge pink">Product</span></td></tr>
+        <tr><td>4</td><td>Carousel (5 slides)</td><td>"Before vs After: how a proper website changes perception"</td><td>"Don't have a website yet? Start here."</td><td><span class="badge purple">Education</span></td></tr>
+        <tr><td>5</td><td>Story series</td><td>Poll → "What's your biggest hurdle to getting a website?" Options: Cost / Time / Coding skills / I don't know where to start</td><td>DM "WEBSITE" to me for the solution</td><td><span class="badge teal">Community</span></td></tr>
+        <tr><td>6</td><td>Reel (15s)</td><td>3-second demo tour: Home → About → Portfolio → Contact (zoomed, fast cuts, trendy audio)</td><td>"Get this template for ₹999 → link in bio"</td><td><span class="badge pink">Product</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 6: REELS & CAROUSELS ════════════════════════ -->
+<div class="section" id="reels">
+  <div class="sec-head">
+    <div class="sec-num">Section 06</div>
+    <h2>Reels & Carousel Frameworks</h2>
+  </div>
+  <p>Reels get 3–5× more reach than static posts on Instagram. Carousels get saved and shared more than any other format. Master these two formats and you won't need ads.</p>
+
+  <h3>10 Reel Concepts (Steal These)</h3>
+  <div class="reel-grid">
+    <div class="reel-card">
+      <div class="reel-num">Reel 01</div>
+      <div class="reel-title">The 30-Second Demo Tour</div>
+      <div class="reel-hook">Hook: "Your portfolio website, ready in 30 minutes. Here's what it looks like 👇"</div>
+      <div class="reel-format">Screen record Netlify demo · Fast cuts · Trending audio · End: price + "link in bio"</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Before vs After</div>
+      <div class="reel-hook">Hook: "No website → professional website. Here's what changed."</div>
+      <div class="reel-format">Split screen: generic blank site vs your template · 15 sec · Transition effect</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Speed Build Timelapse</div>
+      <div class="reel-hook">Hook: "I built a restaurant website in 2 hours. Watch it in 30 seconds."</div>
+      <div class="reel-format">Screen recording of VS Code + browser · Sped up 4× · Show final result</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Reaction to Bad Websites</div>
+      <div class="reel-hook">Hook: "POV: You searched a local business and found… this 😬"</div>
+      <div class="reel-format">Show a (generic/fictional) bad website · Reveal your template as the fix</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">The "What's Inside" Unbox</div>
+      <div class="reel-hook">Hook: "Here's exactly what you get when you buy my ₹999 template"</div>
+      <div class="reel-format">Screen record the .zip contents · README · then the live demo</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">3 Mistakes (Pain + Solution)</div>
+      <div class="reel-hook">Hook: "3 reasons your website isn't getting clients"</div>
+      <div class="reel-format">Text on screen · Mistake 1, 2, 3 · End: "I fix all 3 in my template"</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Buyer Result Story</div>
+      <div class="reel-hook">Hook: "[Name] got 3 client inquiries in a week after launching this"</div>
+      <div class="reel-format">Show their Gumroad review · Screenshot of their live site · Result</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Colour Theme Reveal</div>
+      <div class="reel-hook">Hook: "Same template. 3 different vibes. Which one?"</div>
+      <div class="reel-format">Show 3 colour variations of your template · Comment poll: 1/2/3</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Day in the Life</div>
+      <div class="reel-hook">Hook: "Day in the life of someone who sells websites while sleeping 💤"</div>
+      <div class="reel-format">Morning: Gumroad sales dashboard · Build session · Evening: orders came in</div>
+    </div>
+    <div class="reel-card">
+      <div class="reel-title">Comment Reply Reel</div>
+      <div class="reel-hook">Hook: "Someone asked — 'Can I use this without coding skills?' Let me show you."</div>
+      <div class="reel-format">Answer a real comment with a screen demo · Humanises you + creates engagement loop</div>
+    </div>
+  </div>
+
+  <h3>Carousel Framework (7-Slide Structure)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Slide</th><th>Role</th><th>Content</th><th>Example Text</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Slide 1</strong></td><td>Hook / Cover</td><td>Bold headline that stops the scroll</td><td>"5 reasons your freelance career needs a website (and mine costs ₹999)"</td></tr>
+        <tr><td><strong>Slide 2</strong></td><td>Problem Agitation</td><td>The pain they feel right now</td><td>"Every day without a website, a potential client Googles you — finds nothing — and hires someone else."</td></tr>
+        <tr><td><strong>Slides 3–6</strong></td><td>Value / Tips</td><td>4 actionable points or insights</td><td>Each slide: 1 point. Large text. Short. Saveable.</td></tr>
+        <tr><td><strong>Slide 7</strong></td><td>CTA</td><td>Direct call to action</td><td>"My template solves all of this. ₹999. Link in bio. Go."</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>3 Ready-to-Post Caption Templates</h3>
+
+  <div class="caption-box">
+<span class="cap-label">Caption 1 — Product Launch Post</span>
+New template just dropped. 🖥️
+
+Introducing [Template Name] — a fully responsive [niche] website template you can launch in under an hour.
+
+What's inside:
+✅ [X] pages — Home, About, Services, Contact
+✅ Mobile-first design
+✅ Works on any browser
+✅ No coding skills needed
+✅ 12 months of free updates
+
+Price: ₹[X] (Personal) | ₹[X] (Commercial)
+
+👉 Live preview + buy link in bio.
+
+Drop a "🔥" below if you want a demo video!
+
+#webdesign #websitetemplate #freelancer #portfoliowebsite #htmltemplate #workfromindia
+  </div>
+
+  <div class="caption-box">
+<span class="cap-label">Caption 2 — Education / Value Post</span>
+Most freelancers lose clients before the first call. Here's why 👇
+
+When a potential client hears your name, the first thing they do is Google you.
+
+If nothing comes up — or worse, a messy social profile — you're already losing.
+
+A website does the selling for you 24/7. It shows:
+→ Who you are
+→ What you've done  
+→ Why they should trust you
+
+You don't need a ₹50,000 custom site. You need something clean, fast, and professional.
+
+My portfolio template is ₹999. Takes 30 minutes to set up.
+
+Link in bio. DM me "READY" if you want to see the demo first.
+
+#freelancetips #portfoliotips #indiafreelancer #workfromhome #websitetips
+  </div>
+
+  <div class="caption-box">
+<span class="cap-label">Caption 3 — Social Proof Post</span>
+"I got my first international client 2 weeks after launching the template." 🤩
+
+This was from [first name], a graphic designer from Chennai who used my [Template Name] to finally get her portfolio online.
+
+She spent ₹999.
+She got a client worth ₹25,000.
+
+That's a 25× return.
+
+Her exact words in the DM 👆 (shared with permission)
+
+If you're still waiting to "build the perfect portfolio someday" — this is your sign.
+
+Template link in bio. Same ₹999. Same results possible.
+
+#testimonial #successstory #freelanceIndia #webtemplate #designerportfolio
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 7: ENGAGEMENT ═══════════════════════════════ -->
+<div class="section" id="engagement">
+  <div class="sec-head">
+    <div class="sec-num">Section 07</div>
+    <h2>Engagement Playbook: Comments, DMs & Collabs</h2>
+  </div>
+
+  <h3>Daily Engagement Routine (30 Minutes/Day)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Time Block</th><th>Activity</th><th>Minutes</th><th>Goal</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Morning</strong></td><td>Reply to every comment on your posts from the past 24h</td><td>10 min</td><td>Boost post algorithm, build loyalty</td></tr>
+        <tr><td><strong>Morning</strong></td><td>Comment on 5 posts by your target audience (freelancers, small biz owners). Genuine, 4+ word comments.</td><td>10 min</td><td>Visibility in their followers' feeds</td></tr>
+        <tr><td><strong>Evening</strong></td><td>Reply to DMs. If someone asks about templates → send Gumroad link. If they engage but don't ask → send free tip or resource.</td><td>10 min</td><td>Convert warm leads</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Comment Strategy — Do This, Not That</h3>
+  <div class="two-col">
+    <div class="alert green">
+      <span class="alert-label">Do This — Effective Comments</span>
+      <p>
+        "This is such a common problem — I dealt with this when starting too. The fix I found was [insight]."<br><br>
+        "Your niche is perfect for a one-page portfolio actually — clean and fast to load."<br><br>
+        "That colour palette is on point. What tool did you use to pick it?"
+      </p>
+    </div>
+    <div class="alert pink">
+      <span class="alert-label">Not This — Kills Credibility</span>
+      <p>
+        "Nice post! 🔥🔥" (generic, adds nothing)<br><br>
+        "Check my profile for website templates!" (spam, gets you banned)<br><br>
+        "Buy my templates here: [link]" (self-promotion in comments = instant unfollows)
+      </p>
+    </div>
+  </div>
+
+  <h3>DM Script — Converting a Curious Follower</h3>
+  <div class="caption-box">
+<span class="cap-label">DM Sequence — When Someone Replies to Your Story or Comments</span>
+THEM: "How does this work exactly?"
+
+YOU: "Hey [Name]! 😊 So basically — you buy the template, get a .zip file with all the code, and just swap out your name, photo, and text. No coding needed for the basics. Takes about 30 minutes.
+
+Here's the live demo so you can see it yourself before buying: [Netlify link]
+
+If you have any questions after looking, just DM me back — happy to help!"
+
+---
+
+[If they look at the demo but don't buy after 2 days:]
+
+YOU: "Hey! Did you get a chance to look at the demo? Just wanted to check if you had any questions. Also — just a heads up, I'm releasing a new version next week so the price will go up slightly. Current price is ₹[X]."
+  </div>
+
+  <h3>Collaboration Ideas (No Cost, High Reach)</h3>
+  <div class="card-grid">
+    <div class="card">
+      <span class="card-icon">🤝</span>
+      <div class="card-title">Niche Creator Swap</div>
+      <p class="card-body">Find a freelancer or design educator with 1K–10K followers. Offer them a free template in exchange for an honest story post to their audience. One swap can bring 200–500 profile visits.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🎙️</span>
+      <div class="card-title">Instagram Live Collab</div>
+      <p class="card-body">Do a 30-minute "How to launch your portfolio this weekend" live with another creator. Each of you promotes to your audience. Both accounts grow.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📲</span>
+      <div class="card-title">Collab Post Feature</div>
+      <p class="card-body">Instagram's collab post feature lets two accounts co-author a post. It appears on BOTH feeds. Find a complementary account (logo designer, copywriter) and pitch a joint educational post.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">💬</span>
+      <div class="card-title">Community Account Shoutout</div>
+      <p class="card-body">Find local community accounts (Coimbatore startups, Tamil Nadu freelancers) and offer to create a free resource (colour palette cheat sheet, checklist) in exchange for a story shoutout to their audience.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 8: HASHTAGS ══════════════════════════════════ -->
+<div class="section" id="hashtags">
+  <div class="sec-head">
+    <div class="sec-num">Section 08</div>
+    <h2>Hashtags, Posting Times & Discoverability</h2>
+  </div>
+
+  <h3>Hashtag Strategy — 3-Tier System</h3>
+  <p>Use 20–25 hashtags per post. Mix large (over 1M posts), medium (100K–1M), and small (under 100K). Small hashtags are where you actually rank and get discovered by real people.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Tier</th><th>Size</th><th>Role</th><th>How Many</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Large</strong></td><td>1M+ posts</td><td>Brand association (you won't rank here, but it adds context)</td><td>3–5 hashtags</td></tr>
+        <tr><td><strong>Medium</strong></td><td>100K–1M posts</td><td>Occasional reach, some ranking possible with good engagement</td><td>8–10 hashtags</td></tr>
+        <tr><td><strong>Small</strong></td><td>10K–100K posts</td><td>Where you rank, where niche buyers find you — most important</td><td>8–10 hashtags</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Hashtag Sets by Content Type</h3>
+
+  <p style="color:var(--ink3);font-size:12px;text-transform:uppercase;letter-spacing:0.1em;">Product / Template Posts</p>
+  <div class="hashtag-box">
+    <span class="ht">#websitetemplate</span><span class="ht">#htmltemplate</span><span class="ht">#webdesign</span>
+    <span class="ht">#portfoliotemplate</span><span class="ht">#websitetheme</span><span class="ht">#freelancerportfolio</span>
+    <span class="ht">#digitalproduct</span><span class="ht">#gumroad</span><span class="ht">#sellonline</span>
+    <span class="ht">#indiadesigner</span><span class="ht">#freelanceindia</span><span class="ht">#webdevIndia</span>
+    <span class="ht">#portfoliowebsite</span><span class="ht">#csstemplate</span><span class="ht">#responsivedesign</span>
+    <span class="ht">#tamilnadufreelancer</span><span class="ht">#coimbatorebusiness</span><span class="ht">#startupindia</span>
+    <span class="ht">#digitaldownload</span><span class="ht">#passiveincome</span>
+  </div>
+
+  <p style="color:var(--ink3);font-size:12px;text-transform:uppercase;letter-spacing:0.1em;">Education / Tip Posts</p>
+  <div class="hashtag-box">
+    <span class="ht">#webdesigntips</span><span class="ht">#webdevtips</span><span class="ht">#frontenddevelopment</span>
+    <span class="ht">#htmlcss</span><span class="ht">#learnwebdesign</span><span class="ht">#freelancetips</span>
+    <span class="ht">#designtips</span><span class="ht">#websitetips</span><span class="ht">#smallbusinesstips</span>
+    <span class="ht">#onlinebusiness</span><span class="ht">#techforindia</span><span class="ht">#startuptips</span>
+    <span class="ht">#creatoreconomy</span><span class="ht">#digitalcreator</span><span class="ht">#solopreneur</span>
+    <span class="ht">#buildingpublic</span><span class="ht">#indiemaker</span><span class="ht">#techcommunityIndia</span>
+  </div>
+
+  <p style="color:var(--ink3);font-size:12px;text-transform:uppercase;letter-spacing:0.1em;">Local Business / Niche Posts</p>
+  <div class="hashtag-box">
+    <span class="ht">#cbesalon</span><span class="ht">#coimbatorebusiness</span><span class="ht">#tamilnadubusiness</span>
+    <span class="ht">#salonwebsite</span><span class="ht">#restaurantwebsite</span><span class="ht">#clinicwebsite</span>
+    <span class="ht">#gymwebsite</span><span class="ht">#smallbusinessIndia</span><span class="ht">#localbiztips</span>
+    <span class="ht">#getwebsite</span><span class="ht">#websiteforfreelancers</span><span class="ht">#indiabusiness</span>
+  </div>
+
+  <h3>Best Posting Times (India IST)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Day</th><th>Best Time (IST)</th><th>Audience Mood</th><th>Best Format</th></tr></thead>
+      <tbody>
+        <tr><td>Monday</td><td>8:00 AM – 9:30 AM</td><td>Starting the week, motivated</td><td>Carousel (educational)</td></tr>
+        <tr><td>Tuesday</td><td>7:00 PM – 9:00 PM</td><td>After work, scrolling</td><td>Reel</td></tr>
+        <tr><td>Wednesday</td><td>12:00 PM – 1:30 PM</td><td>Lunch break browse</td><td>Static product post</td></tr>
+        <tr><td>Thursday</td><td>7:00 PM – 9:00 PM</td><td>Winding down, planning weekend</td><td>Carousel (tips)</td></tr>
+        <tr><td>Friday</td><td>5:00 PM – 7:00 PM</td><td>TGIF energy, sharing mood</td><td>Reel (fun/BTS)</td></tr>
+        <tr><td>Saturday</td><td>10:00 AM – 12:00 PM</td><td>Relaxed, have time to buy</td><td>Product post with strong CTA</td></tr>
+        <tr><td>Sunday</td><td>Stories only</td><td>Low post competition</td><td>Polls, Q&A, DM engagement</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="alert purple">
+    <span class="alert-label">Timing Tip</span>
+    <p>Post your <strong>product-sale posts</strong> on Saturday 10 AM or Wednesday lunch — these are peak browsing + buying times. Post <strong>educational carousels</strong> Monday morning when people are in "self-improvement mode." Reels work well any evening after 6 PM.</p>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 9: SALES FUNNEL ═════════════════════════════ -->
+<div class="section" id="funnel">
+  <div class="sec-head">
+    <div class="sec-num">Section 09</div>
+    <h2>Instagram → Gumroad Sales Funnel</h2>
+  </div>
+
+  <h3>The Full Conversion Journey</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Stage</th><th>Where It Happens</th><th>Your Job</th><th>Key Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Discovery</strong></td><td>Reel / Explore / Hashtag</td><td>Stop the scroll with a strong hook</td><td>Hook line in first 2 seconds of Reel; bold slide 1 on carousel</td></tr>
+        <tr><td><strong>2. Interest</strong></td><td>Profile visit</td><td>Profile must confirm they're in the right place</td><td>Bio, highlights, and feed must all say the same thing</td></tr>
+        <tr><td><strong>3. Consideration</strong></td><td>Highlights → "Templates" + "Reviews"</td><td>Answer objections before they ask</td><td>FAQ highlight, review screenshots, "How It Works" story</td></tr>
+        <tr><td><strong>4. Intent</strong></td><td>Bio link click → Gumroad</td><td>Gumroad page must close the sale</td><td>Cover image, clear description, live demo URL, reviews on page</td></tr>
+        <tr><td><strong>5. Purchase</strong></td><td>Gumroad checkout</td><td>Frictionless payment</td><td>UPI, card, PayPal accepted; price feels fair</td></tr>
+        <tr><td><strong>6. Post-Purchase</strong></td><td>Email + DM follow-up</td><td>Delight → review → repeat buyer</td><td>Auto-email + manual "How's it going?" DM after 48h</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Story → Sale Sequence (Do This Every Week)</h3>
+  <ol class="step-list">
+    <li><strong>Story 1 (Monday):</strong> Ask a pain-point question. "Do you have a professional website for your freelance work? 👆Yes / 👇Not Yet." This warms the audience and tells you who to target.</li>
+    <li><strong>Story 2 (Tuesday):</strong> Show the problem. "If you voted 'Not Yet' — here's what you're missing every day without a portfolio..." Show a stat or story.</li>
+    <li><strong>Story 3 (Wednesday):</strong> Introduce your solution. "I have a template that fixes this. Here's a 20-second demo 👇" Show the Netlify preview screen recording.</li>
+    <li><strong>Story 4 (Thursday):</strong> Social proof. Screenshot of a review or testimonial. "This is what happened to [name] after launching the template."</li>
+    <li><strong>Story 5 (Friday):</strong> Direct CTA. "It's ₹999. Link in bio. This weekend is the perfect time to get your portfolio online. Don't overthink it." + link sticker directly to Gumroad product page.</li>
+  </ol>
+
+  <div class="alert green">
+    <span class="alert-label">Link Sticker Strategy</span>
+    <p>Instagram now allows link stickers in Stories for ALL accounts (no follower minimum). <strong>Use a link sticker directly to your Gumroad product page in every sale-intent story.</strong> This is your single most powerful conversion tool on Instagram. Add it to the bottom-right of every story that mentions price or the template.</p>
+  </div>
+
+  <h3>Handling Orders & Customer Support via Instagram</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Situation</th><th>Response Time</th><th>What to Do</th></tr></thead>
+      <tbody>
+        <tr><td>DM: "How do I download?" after purchase</td><td>Within 24h</td><td>Check their Gumroad order email. If not received → ask for order ID → manually resend from Gumroad dashboard.</td></tr>
+        <tr><td>DM: "I can't open the file"</td><td>Within 24h</td><td>"On Windows: right-click → Extract All. On Mac: double-click the .zip. Let me know if that works!" — solves 90% of issues.</td></tr>
+        <tr><td>DM: "Can I get a refund?"</td><td>Within 12h</td><td>Check if they've downloaded. If not → full refund via Gumroad. If yes → offer help first; if issue is genuine bug → refund.</td></tr>
+        <tr><td>DM: "Can you customise this for me?"</td><td>Same day</td><td>This is a freelance opportunity. Quote ₹2,000–₹8,000 for customisation on top of the template price. Keep it simple.</td></tr>
+        <tr><td>Negative comment on post</td><td>Within 2h</td><td>"Hey [name] — so sorry to hear that! Please DM me directly and I'll make it right 🙏" Never argue in comments.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 10: 12-WEEK PLAN ════════════════════════════ -->
+<div class="section" id="plan">
+  <div class="sec-head">
+    <div class="sec-num">Section 10</div>
+    <h2>12-Week Step-by-Step Action Plan</h2>
+  </div>
+
+  <div class="metric-grid">
+    <div class="metric"><span class="metric-num">Wk 1–2</span><span class="metric-label">Foundation</span></div>
+    <div class="metric"><span class="metric-num">Wk 3–4</span><span class="metric-label">Launch</span></div>
+    <div class="metric"><span class="metric-num">Wk 5–8</span><span class="metric-label">Growth</span></div>
+    <div class="metric"><span class="metric-num">Wk 9–12</span><span class="metric-label">Scale</span></div>
+  </div>
+
+  <div class="timeline">
+
+    <div class="tl-item">
+      <div class="tl-dot">1</div>
+      <div class="tl-week">Week 1</div>
+      <div class="tl-title">Accounts, Branding & Product Ready</div>
+      <div class="tl-goal">Milestone: Instagram + Gumroad live, first product uploaded</div>
+      <ul class="tl-tasks">
+        <li>Create Instagram Business account. Choose username from Section 4. Switch to Professional (Creator) account in settings.</li>
+        <li>Set up Gumroad: profile, bank connection, 1 product uploaded with all tiers.</li>
+        <li>Create Canva brand kit: 3 colours, 2 fonts, 5 template designs (post, carousel, story, reel thumbnail, highlight cover).</li>
+        <li>Write and set your Instagram bio (use one of the 5 options from Section 4).</li>
+        <li>Create 5 Highlight covers and set up all 5 Highlight categories (even if empty).</li>
+        <li>Create your Linktree or set your Gumroad profile URL in bio.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">2</div>
+      <div class="tl-week">Week 2</div>
+      <div class="tl-title">Content Bank & Pre-Launch Posting</div>
+      <div class="tl-goal">Milestone: 9 posts live, daily posting habit formed</div>
+      <ul class="tl-tasks">
+        <li>Batch-create 9 posts in advance: 3 carousels, 3 static images, 3 reel thumbnails (film reels too).</li>
+        <li>Post 1 introductory post: "Hi, I'm [name] and I build website templates. Here's what I make..." — show product + face.</li>
+        <li>Post 1 education carousel: "5 reasons every freelancer needs a portfolio website."</li>
+        <li>Start following 30 accounts in your target niche (freelancers, small business pages). Genuine engagement only.</li>
+        <li>Comment thoughtfully on 5 posts per day in your niche — set a daily phone alarm.</li>
+        <li>Add your template preview to the "Templates" Highlight.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">3</div>
+      <div class="tl-week">Week 3</div>
+      <div class="tl-title">First Reel + Story Sales Sequence</div>
+      <div class="tl-goal">Milestone: First reel posted, first story sales sequence completed</div>
+      <ul class="tl-tasks">
+        <li>Film and post your first Reel: "30-second template demo tour." Use trending audio from Instagram's audio library.</li>
+        <li>Run your first 5-story sales sequence (see Section 9 — Monday to Friday story plan).</li>
+        <li>DM 10 followers who liked your posts: not to sell, but to ask "What's your biggest website challenge right now?" Listen and learn.</li>
+        <li>Ask 5 friends/peers to leave a Gumroad review (send them a free copy in exchange).</li>
+        <li>Post a "before/after" carousel with your template mockup.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">4</div>
+      <div class="tl-week">Week 4</div>
+      <div class="tl-title">First Sale Push</div>
+      <div class="tl-goal">Milestone: FIRST PAID SALE on Gumroad 🎯</div>
+      <ul class="tl-tasks">
+        <li>Post your first direct product promotion post: full mockup + price + "Link in bio" CTA.</li>
+        <li>Run a "Launch Week" story campaign: 7 days of stories building to a soft discount ("₹799 this week only, goes to ₹999 next week").</li>
+        <li>Post in 2 relevant Facebook Groups and LinkedIn (don't spam; share a free tip then mention the template).</li>
+        <li>Reach out to 3 Instagram accounts with 500–3,000 followers in your niche for a collab post (offer free template access in exchange).</li>
+        <li>Metrics check: Profile visits this week? Bio link clicks? Gumroad page views? Adjust if needed.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">5</div>
+      <div class="tl-week">Weeks 5–6</div>
+      <div class="tl-title">Content Consistency + Hashtag Optimisation</div>
+      <div class="tl-goal">Milestone: 500 followers, 5+ Gumroad reviews, 3–5 sales</div>
+      <ul class="tl-tasks">
+        <li>Post 4–5 times per week consistently. Use the weekly calendar from Section 5.</li>
+        <li>Test 3 different hashtag sets (from Section 8). After 2 weeks, check Instagram Insights to see which drove more reach. Keep the best set.</li>
+        <li>Post a "buyer result" story/post — screenshot of a buyer's live website using your template.</li>
+        <li>Film a "speed build" Reel — 30 seconds of your coding process, sped up. Show the final result.</li>
+        <li>Add FAQ answers to your Highlights section based on real DMs you've received.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">6</div>
+      <div class="tl-week">Weeks 7–8</div>
+      <div class="tl-title">Collab Outreach + Second Product</div>
+      <div class="tl-goal">Milestone: 1K followers, 10+ sales, second template launched</div>
+      <ul class="tl-tasks">
+        <li>Launch your second template in a new niche. Do a proper "launch week" story sequence.</li>
+        <li>Find 2 collab partners (Instagram's Collab Post feature). Pitch: "I'll feature your service/work if you co-author a post with me."</li>
+        <li>Start posting 1 Reel per week minimum. Reels are the fastest organic growth lever on Instagram right now.</li>
+        <li>Run an Instagram Q&A sticker: "Ask me anything about getting a website for your business." Answer 10 questions via stories. Each answer is content.</li>
+        <li>Email your Gumroad buyers (via Gumroad's email feature): "New template just launched — 20% off for existing buyers this week."</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">7</div>
+      <div class="tl-week">Weeks 9–10</div>
+      <div class="tl-title">Authority Building + Community</div>
+      <div class="tl-goal">Milestone: 2K followers, 25+ sales, first repeat buyer</div>
+      <ul class="tl-tasks">
+        <li>Start a weekly "web tip Tuesday" series — one actionable web design tip every Tuesday. Saves + shares will compound over time.</li>
+        <li>Engage with accounts that have 5K–50K followers in complementary niches (logo designers, copywriters, photographers). Build genuine rapport.</li>
+        <li>Post your first "income report" or "X sales this month" post — transparent, honest, builds trust and curiosity.</li>
+        <li>Create a free mini resource (1-page checklist or colour palette PDF) and offer it via link in bio alongside paid products. Grows your Gumroad email list.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">8</div>
+      <div class="tl-week">Weeks 11–12</div>
+      <div class="tl-title">Review & Systemise</div>
+      <div class="tl-goal">Milestone: Predictable weekly sales, 3+ templates live</div>
+      <ul class="tl-tasks">
+        <li>Review all Instagram Insights: top 5 posts by reach, saves, and profile visits. Double down on that format.</li>
+        <li>Identify your #1 traffic source to Gumroad (bio link, story link, or DM). Put 70% of energy there.</li>
+        <li>Create a content batch system: spend 3 hours on Sunday creating all content for the week. Schedule with Meta Business Suite (free).</li>
+        <li>Set a monthly revenue target for Month 4: minimum 20 sales at average ₹1,500 = ₹30,000/month.</li>
+        <li>Consider applying to Creative Market or Etsy as additional channels to compound sales.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <h3>Key Metrics to Track Weekly</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Metric</th><th>Where to Find</th><th>Week 4 Target</th><th>Week 12 Target</th></tr></thead>
+      <tbody>
+        <tr><td>Followers</td><td>Instagram profile</td><td>200+</td><td>2,000+</td></tr>
+        <tr><td>Profile visits / week</td><td>Instagram Insights</td><td>150+</td><td>1,500+</td></tr>
+        <tr><td>Bio link clicks / week</td><td>Instagram Insights → Bio link</td><td>30+</td><td>200+</td></tr>
+        <tr><td>Gumroad page views</td><td>Gumroad Dashboard</td><td>50+</td><td>500+</td></tr>
+        <tr><td>Gumroad conversion rate</td><td>Sales ÷ Page views</td><td>2%+</td><td>4%+</td></tr>
+        <tr><td>Sales / week</td><td>Gumroad Dashboard</td><td>1–3</td><td>10–20</td></tr>
+        <tr><td>Revenue / month</td><td>Gumroad Payouts</td><td>₹2,000+</td><td>₹20,000+</td></tr>
+        <tr><td>Reel average reach</td><td>Instagram Insights</td><td>500+</td><td>5,000+</td></tr>
+        <tr><td>Reviews on Gumroad</td><td>Gumroad product page</td><td>5+</td><td>25+</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ SECTION 11: COMPLIANCE ══════════════════════════════ -->
+<div class="section" id="compliance">
+  <div class="sec-head">
+    <div class="sec-num">Section 11</div>
+    <h2>Compliance, Disclosures & Best Practices</h2>
+  </div>
+
+  <h3>What You Must Disclose on Instagram</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Situation</th><th>What to Disclose</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Testimonial / review post</td><td>"Shared with buyer's permission" or "Verified buyer review"</td><td>Caption or story slide text</td></tr>
+        <tr><td>Paid collaboration (if any)</td><td>#ad or #sponsored or "Paid partnership" tag</td><td>Caption (required by Instagram TOS)</td></tr>
+        <tr><td>Affiliate links (if you promote other tools)</td><td>"Affiliate link" or "I earn a commission if you buy"</td><td>Caption</td></tr>
+        <tr><td>Price claims</td><td>Show the full price, not just the lowest tier without context</td><td>Caption + story</td></tr>
+        <tr><td>Income claims ("I earn ₹X/month")</td><td>Add "Results may vary. This is my personal result."</td><td>Caption</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Instagram Terms of Service — Key Rules</h3>
+  <ul class="checklist">
+    <li>Do not buy followers or engagement — Instagram detects this and suppresses your reach permanently</li>
+    <li>Do not post the same hashtag set on every post (Instagram sees this as spam). Rotate between 3–4 hashtag sets.</li>
+    <li>Do not DM strangers with a sales pitch without prior engagement — this violates Instagram's spam policies and can get your account flagged</li>
+    <li>Do not post more than 3–4 stories with external link stickers per day — overuse can reduce story views</li>
+    <li>Do not repost others' work without credit — always tag the original creator</li>
+  </ul>
+
+  <h3>Digital Product Legals (India)</h3>
+  <div class="two-col">
+    <div class="alert gold">
+      <span class="alert-label">GST Note (India)</span>
+      <p>Digital products (website templates) sold to Indian buyers are subject to GST at 18% if your annual turnover exceeds ₹20 lakh. Below that threshold: no GST registration needed. Gumroad handles international tax (VAT) automatically for non-Indian buyers.</p>
+    </div>
+    <div class="alert teal">
+      <span class="alert-label">Licence vs Copyright</span>
+      <p>Your templates are copyrighted automatically when you create them. A licence is what you're selling — the right to use the template. Always include a licence.txt in your zip. This protects you legally if a buyer misuses the template.</p>
+    </div>
+  </div>
+
+  <h3>Accessibility Checklist for Your Templates</h3>
+  <ul class="checklist">
+    <li>Alt text on all images (makes your templates more professional and SEO-friendly)</li>
+    <li>Minimum 4.5:1 colour contrast ratio for body text (use WebAIM Contrast Checker — free)</li>
+    <li>All form fields have visible labels (not just placeholder text)</li>
+    <li>Keyboard-navigable — all links and buttons work with Tab + Enter</li>
+    <li>Semantic HTML — use h1, h2, nav, main, footer correctly (buyers love this; it helps their SEO too)</li>
+  </ul>
+
+  <div class="alert pink">
+    <span class="alert-label">Final Mindset Note</span>
+    <p>Organic Instagram growth is a compound game. Weeks 1–4 feel slow. Weeks 5–8 feel like momentum is building. Weeks 9–12 feel like something clicked. <strong>The creators who "suddenly blew up" were posting consistently for 90 days before anyone noticed.</strong> Your job in month one is not to go viral — it's to find the content format your audience responds to and keep showing up. The sales follow the trust. The trust follows the consistency.</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <p>This guide covers organic growth only — no paid advertising required.<br>
+  Platform policies (Instagram, Gumroad) change — verify current rules at instagram.com/legal and help.gumroad.com<br>
+  Tax advice is general — consult a CA for your specific situation.</p>
+</footer>
+
+</body>
+</html>
